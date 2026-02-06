@@ -1,0 +1,193 @@
+
+body{
+    margin: 320px 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-product{
+    width: 33vw;
+    /* height: 80vh; */
+    box-sizing: border-box;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.card-product__img{
+    background: url(img/image-omelette.jpeg) center/cover no-repeat;
+    width: 100%;
+    height: 260px;
+    border-radius: 10px;
+}
+
+h1, h2{
+    font-family: 'Young Serif', serif;
+    font-weight: 400;
+    color: hsl(24, 5%, 18%);
+    text-shadow: none;
+}
+
+h2{
+    color:hsl(14, 45%, 36%);
+}
+
+.special-h{
+    margin-block-start: 2px;
+}
+
+.card-product__description p{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+    font-size: 0.9em;
+}
+
+.card-product__preparation-time{
+    background-color: hsl(330, 100%, 98%);
+    width: 100%;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 30px 0px 0px 0px;
+    padding: 0px 0px 0px 20px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+}
+
+h3{
+    color: hsl(332, 51%, 32%)
+}
+
+.card-product__preparation-time ul {
+    padding-left: 25px; /* Общий отступ списка */
+    
+}
+
+li {
+    padding-left: 15px; /* Отступ текста от маркера */
+    margin-bottom: 10px;
+}
+
+.card-product__ingredients-detalis{
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.card-product__ingredients-detalis ul{
+    padding-left: 25px;
+}
+
+.card-product__ingredients-detalis li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+
+.card-product__ingredients-detalis li{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+}
+
+.card-product__ingredients-summary{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    color:hsl(30, 10%, 34%)
+}
+
+.ingredients-summary::-webkit-details-marker {
+    display: none; /* Скрываем стрелку в Chrome/Safari */
+}
+
+.arrow {
+    transition: transform 0.8s; /* Плавное вращение за 0.3 сек */
+}
+
+.card-product__ingredients-detalis[open] .arrow {
+    transform: rotate(180deg); /* При открытии поворачиваем на 180° */
+    
+}
+
+body:has(.card-product__ingredients-detalis[open]) {
+    margin: 400px 0;
+}
+
+
+
+
+/* полезный функциона для разделения блоков линией замена hr */
+/* section:not(:last-child) {
+    border-bottom: 3px solid hsl(30, 18%, 87%);
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+} */
+
+.section-divider {
+    border: none;
+    height: 1px;
+    background-color: hsl(30, 18%, 87%);
+    margin: 30px 0px 20px 0px;
+    width: 100%;
+}
+
+.card-product__instructions-order-list{
+    padding-left: 25px;
+}
+
+.card-product__instructions-order-list li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+
+.card-product__instructions-order-list li{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+}
+
+.card-product__nutrition-section {
+    display: grid;
+    grid-template-rows: 1fr;
+    width: 100%;
+}
+
+.nutrition-row {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   border-bottom: 1px solid hsl(30, 18%, 87%);
+   padding: 8px 0;
+}
+
+.nutrition-row:last-child{
+    border-bottom: none;
+}
+
+.card-product__nutrition{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    color: hsl(30, 10%, 34%);
+}
+
+
+
+.card-product__nutrition-section .nutrition-value{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    color: hsl(14, 45%, 36%);
+}
+
+
+
